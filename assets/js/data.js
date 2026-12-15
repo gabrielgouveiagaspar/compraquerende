@@ -41,7 +41,8 @@ const CATEGORIAS = [
   { id: 'negocios',  nome: 'Empreendedorismo',      icone: '🚀' },
   { id: 'saude',     nome: 'Saúde & Bem-Estar',     icone: '💚' },
   { id: 'educacao',  nome: 'Educação & Carreira',   icone: '🎓' },
-  { id: 'pessoal',   nome: 'Desenvolvimento Pessoal', icone: '🎯' }
+  { id: 'pessoal',   nome: 'Desenvolvimento Pessoal', icone: '🎯' },
+  { id: 'espaco-kids', nome: 'Espaço Kids',           icone: '🧸' }
 ];
 
 /* Tipos de produto — o cliente vende curso, e-book e guia */
