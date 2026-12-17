@@ -561,7 +561,13 @@ p{ margin:0 0 1em; color:var(--text-2); }
   transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease;
 }
 .card:hover{ transform:translateY(-5px); border-color:rgba(25,224,92,.35); box-shadow:var(--shadow-lg); }
-.card__media{ aspect-ratio:16/10; position:relative; display:grid; place-items:center; overflow:hidden; }
+.card__media{
+  aspect-ratio:16/9; position:relative; display:grid; place-items:center; overflow:hidden;
+  /* As capas são aplicadas como background inline pelo cardProduto. */
+  background-size:contain !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+}
 .card__media span{
   font-family:var(--font-head); font-weight:800;
   font-size:1.9rem; color:rgba(255,255,255,.95);
