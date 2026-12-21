@@ -1481,3 +1481,10 @@ tbody tr:hover{ background:rgba(255,255,255,.02); }
 .footer__parceira{ display:inline-flex; align-items:center; gap:10px; font-size:.75rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--muted); }
 .footer__parceira img{ height:22px; width:auto; mix-blend-mode:screen; }
 .footer__parceira:hover, .footer__parceira:focus-visible{ color:var(--green); }
+
+/* Maisfy no topo (empresa parceira) */
+.header__parceira{ display:flex; align-items:center; gap:8px; padding-left:14px; margin-left:4px; border-left:1px solid var(--border);
+  font-size:.62rem; font-weight:700; letter-spacing:.8px; text-transform:uppercase; color:var(--muted); line-height:1.1; }
+.header__parceira img{ height:20px; width:auto; mix-blend-mode:screen; }
+.header__parceira span{ max-width:64px; }
+@media (max-width:900px){ .header__parceira span{ display:none; } .header__parceira{ padding-left:10px; } .header__parceira img{ height:16px; } }
