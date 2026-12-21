@@ -119,7 +119,7 @@ const SCHEMA = [
     { k:'marquee.ativo', label:'Mostrar a faixa', tipo:'bool', padrao:true },
     { k:'marquee.itens', label:'Itens da faixa', tipo:'lista',
       padrao:['✓ A partir de R$ 9,90','✓ Acesso vitalício','✓ 7 dias de garantia',
-              '✓ Pagamento seguro Cakto','✓ Pix, cartão ou boleto','✓ Atendimento por WhatsApp',
+              '✓ Pagamento seguro Maisfy','✓ Pix, cartão ou boleto','✓ Atendimento por WhatsApp',
               '✓ Acesse pelo celular','✓ Atualizações grátis'],
       ajuda:'Um por linha. Entre 6 e 10 funciona melhor.' }
   ]
@@ -165,7 +165,7 @@ const SCHEMA = [
       ],
       padrao:[
         { titulo:'Escolha o produto',    texto:'Veja o conteúdo completo, o formato e o que dizem as pessoas antes de decidir. Nada é escondido.' },
-        { titulo:'Compre com segurança', texto:'O pagamento acontece dentro da Cakto, com Pix, cartão ou boleto. Seus dados nunca passam por aqui.' },
+        { titulo:'Compre com segurança', texto:'O pagamento acontece dentro da Maisfy, com Pix, cartão ou boleto. Seus dados nunca passam por aqui.' },
         { titulo:'Receba na hora',       texto:'Compra aprovada, acesso liberado em seguida. No Pix e no cartão costuma levar menos de 5 minutos.' },
         { titulo:'Use e aplique',        texto:'Acesse no celular ou no computador. E com 7 dias para desistir se não for o que esperava.' }
       ]
@@ -183,7 +183,7 @@ const SCHEMA = [
       padrao:'Depoimentos enviados por clientes. Resultados variam conforme a dedicação e o contexto de cada pessoa.',
       ajuda:'Esse aviso protege você juridicamente. Recomendo não remover.' },
     { k:'dep.itens', label:'Depoimentos', tipo:'grupo',
-      ajuda:'Publique apenas depoimento que existiu de verdade. Depoimento inventado é publicidade enganosa pelo CDC e pode derrubar seu produto na Cakto.',
+      ajuda:'Publique apenas depoimento que existiu de verdade. Depoimento inventado é publicidade enganosa pelo CDC e pode derrubar seu produto na Maisfy.',
       sub:[
         { k:'nome',  label:'Nome da pessoa', tipo:'texto' },
         { k:'papel', label:'O que ela comprou', tipo:'texto' },
@@ -216,7 +216,7 @@ const SCHEMA = [
       padrao:['Preço baixo de propósito: conhecimento não deveria ser privilégio',
               'Curadoria antes de entrar no catálogo',
               'Conteúdo prático, para aplicar no dia a dia',
-              'Pagamento pela Cakto, plataforma segura de pagamentos',
+              'Pagamento pela Maisfy, plataforma segura de pagamentos',
               '7 dias de garantia em tudo, sem precisar justificar',
               'Atendimento humano pelo WhatsApp, antes e depois da compra'],
       ajuda:'Um por linha. O ✓ verde é colocado automaticamente.' },
@@ -240,19 +240,19 @@ const SCHEMA = [
       ],
       padrao:[
         { q:'Como recebo o produto depois de comprar?',
-          a:'O pagamento é processado pela Cakto, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Cakto envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.' },
+          a:'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.' },
         { q:'Por quanto tempo tenho acesso?',
           a:'O acesso é vitalício. Você compra uma vez e acessa quantas vezes quiser, pelo tempo que quiser, incluindo as atualizações futuras do material sem pagar nada a mais.' },
         { q:'E se eu não gostar? Tem garantia?',
-          a:'Sim. Todos os produtos têm 7 dias de garantia incondicional, previstos no Código de Defesa do Consumidor. Se dentro desse prazo você achar que não é para você, pede o reembolso direto na Cakto e recebe 100% do valor de volta, sem precisar justificar.' },
+          a:'Sim. Todos os produtos têm 7 dias de garantia incondicional, previstos no Código de Defesa do Consumidor. Se dentro desse prazo você achar que não é para você, pede o reembolso direto na Maisfy e recebe 100% do valor de volta, sem precisar justificar.' },
         { q:'Por que os preços são tão baixos?',
           a:'Porque é exatamente essa a proposta. Trabalhamos com infoprodutos de baixo custo para que o preço não seja o motivo de alguém deixar de aprender algo útil. Conteúdo prático, direto, sem enrolação e sem custar o valor de uma prestação.' },
         { q:'Quais são as formas de pagamento?',
-          a:'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Cakto. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.' },
+          a:'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.' },
         { q:'Preciso ter experiência ou conhecimento prévio?',
           a:'Na maior parte dos produtos, não. Cada página informa o nível — quase tudo é feito para iniciante absoluto e começa explicando o básico antes de avançar.' },
         { q:'O pagamento é seguro?',
-          a:'É. Nós não processamos nem armazenamos dados de cartão: toda a transação acontece dentro da Cakto, que é certificada e usa criptografia de ponta a ponta. Seus dados financeiros nunca passam por este site.' },
+          a:'É. Nós não processamos nem armazenamos dados de cartão: toda a transação acontece dentro da Maisfy, que é certificada e usa criptografia de ponta a ponta. Seus dados financeiros nunca passam por este site.' },
         { q:'Qual a diferença entre curso, e-book e guia?',
           a:'Curso é conteúdo em vídeo, dividido em aulas, que você assiste no computador ou no celular. E-book e guia são materiais em PDF, para ler na tela ou imprimir. A página de cada produto mostra qual é o formato, a quantidade de aulas ou de páginas e o tempo estimado.' },
         { q:'Tenho uma dúvida antes de comprar. Como falo com vocês?',
@@ -310,7 +310,7 @@ const SCHEMA = [
     { k:'pd.garantiaSelo',  label:'Selo da garantia', tipo:'texto', padrao:'7 DIAS GARANTIA' },
     { k:'pd.garantiaTitulo',label:'Garantia — título', tipo:'texto', padrao:'Risco zero para você' },
     { k:'pd.garantiaTexto', label:'Garantia — texto', tipo:'area',
-      padrao:'Comprou, acessou e achou que não é para você? Pede o reembolso dentro de 7 dias direto na Cakto e recebe 100% do valor de volta — sem precisar justificar e sem letra miúda.' },
+      padrao:'Comprou, acessou e achou que não é para você? Pede o reembolso dentro de 7 dias direto na Maisfy e recebe 100% do valor de volta — sem precisar justificar e sem letra miúda.' },
 
     { k:'pd.ajudaTitulo', label:'Caixa de dúvida — título', tipo:'texto', padrao:'Ficou com dúvida sobre este produto?' },
     { k:'pd.ajudaTexto',  label:'Caixa de dúvida — texto', tipo:'texto',
@@ -318,7 +318,7 @@ const SCHEMA = [
     { k:'pd.ajudaBotao',  label:'Caixa de dúvida — botão', tipo:'texto', padrao:'💬 Perguntar' },
 
     { k:'pd.seguranca',   label:'Aviso de compra segura', tipo:'texto',
-      padrao:'🔒 Compra segura processada pela Cakto ou Maisfy' },
+      padrao:'🔒 Compra segura processada pela Maisfy' },
     { k:'pd.formasPgto',  label:'Formas de pagamento', tipo:'texto', padrao:'Pix · Cartão · Boleto' },
     { k:'pd.relacionados',label:'Título dos relacionados', tipo:'texto', padrao:'Quem viu este também levou' }
   ]
@@ -394,9 +394,9 @@ const SCHEMA = [
     { k:'rod.copyright', label:'Linha de copyright', tipo:'texto',
       padrao:'Compra Que Rende. Todos os direitos reservados.',
       ajuda:'O ano é colocado automaticamente na frente.' },
-    { k:'rod.pagamento', label:'Selo de pagamento', tipo:'texto', padrao:'Pagamentos processados por Cakto e Maisfy 🔒' },
+    { k:'rod.pagamento', label:'Selo de pagamento', tipo:'texto', padrao:'Pagamentos processados por Maisfy 🔒' },
     { k:'rod.aviso',     label:'Aviso legal', tipo:'area',
-      padrao:'Este site não é afiliado ao Facebook, Google ou Instagram. Os produtos são comercializados e entregues pela plataformas Cakto e Maisfy, responsáveis pelo processamento dos pagamentos e pela entrega dos produtos, que são de produtores parceiros. Os resultados citados em depoimentos são individuais e não representam garantia de resultado — dependem do esforço, da dedicação e do contexto de cada pessoa.',
+      padrao:'Este site não é afiliado ao Facebook, Google ou Instagram. Os produtos são comercializados e entregues pela plataforma Maisfy, responsáveis pelo processamento dos pagamentos e pela entrega dos produtos, que são de produtores parceiros. Os resultados citados em depoimentos são individuais e não representam garantia de resultado — dependem do esforço, da dedicação e do contexto de cada pessoa.',
       ajuda:'Recomendo fortemente não apagar. É o que protege você de reclamação sobre promessa de resultado.' }
   ]
 },
@@ -412,7 +412,7 @@ const SCHEMA = [
       padrao:'Compra Que Rende — Cursos e e-books a partir de R$ 9,90',
       ajuda:'Até 60 caracteres. Acima disso o Google corta.' },
     { k:'seo.descricao', label:'Descrição da página inicial', tipo:'area',
-      padrao:'Infoprodutos de baixo custo: cursos online, e-books e guias sobre renda extra, empreendedorismo, saúde, segurança e educação. Compra segura pela Cakto, com 7 dias de garantia.',
+      padrao:'Infoprodutos de baixo custo: cursos online, e-books e guias sobre renda extra, empreendedorismo, saúde, segurança e educação. Compra segura pela Maisfy, com 7 dias de garantia.',
       ajuda:'Entre 120 e 160 caracteres.' },
     { k:'seo.palavras',  label:'Palavras-chave', tipo:'texto',
       padrao:'compras, infoprodutos, cursos online baratos, e-book renda extra, curso low ticket' }

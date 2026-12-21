@@ -522,7 +522,7 @@ const Auth = {
 /* =========================================================
    15. RASTREIO DE CLIQUE NO BOTÃO DE COMPRA
    ---------------------------------------------------------
-   Acrescenta ?src= no link da Cakto. No painel da Cakto
+   Acrescenta ?src= no link da Maisfy. No painel da Maisfy
    você filtra por SRC e vê quanto cada origem vendeu.
    ========================================================= */
 function linkHotmart(produto, origem){
@@ -535,7 +535,7 @@ function linkHotmart(produto, origem){
 function irParaHotmart(produto, origem){
   const url = linkHotmart(produto, origem);
   if (url === '#' || url.includes('SEU-CODIGO-AQUI')){
-    toast('Link da Cakto ainda não configurado para este produto.');
+    toast('Link da Maisfy ainda não configurado para este produto.');
     return;
   }
   /* Se instalar Pixel do Meta ou Google Ads, dispare o evento aqui:

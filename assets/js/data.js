@@ -459,7 +459,7 @@ const PRODUTOS = [
    Na pratica o estrago comum nao e ataque, e tipografia: um "&" num
    titulo, umas aspas num depoimento, e o bloco sai torto sem erro
    nenhum no console. O caso grave existe tambem - quem entrar no
-   painel deixaria de so mudar o link da Cakto e passaria a rodar
+   painel deixaria de so mudar o link da Maisfy e passaria a rodar
    script em todo visitante - e as duas razoes pedem a mesma linha.
 
    textContent resolveria, mas obrigaria a montar no e por no, e o
@@ -729,7 +729,7 @@ const DEPOIMENTOS = [
 const FAQS = [
   {
     q: 'Como recebo o produto depois de comprar?',
-    a: 'O pagamento é processado pela Cakto, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Cakto envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.'
+    a: 'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.'
   },
   {
     q: 'Por quanto tempo tenho acesso?',
@@ -737,7 +737,7 @@ const FAQS = [
   },
   {
     q: 'E se eu não gostar? Tem garantia?',
-    a: 'Sim. Todos os produtos têm 7 dias de garantia incondicional, previstos no Código de Defesa do Consumidor. Se dentro desse prazo você achar que não é para você, pede o reembolso direto na Cakto e recebe 100% do valor de volta, sem precisar justificar.'
+    a: 'Sim. Todos os produtos têm 7 dias de garantia incondicional, previstos no Código de Defesa do Consumidor. Se dentro desse prazo você achar que não é para você, pede o reembolso direto na Maisfy e recebe 100% do valor de volta, sem precisar justificar.'
   },
   {
     q: 'Por que os preços são tão baixos?',
@@ -745,7 +745,7 @@ const FAQS = [
   },
   {
     q: 'Quais são as formas de pagamento?',
-    a: 'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Cakto. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.'
+    a: 'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.'
   },
   {
     q: 'Preciso ter experiência ou conhecimento prévio?',
@@ -753,7 +753,7 @@ const FAQS = [
   },
   {
     q: 'O pagamento é seguro?',
-    a: 'É. Nós não processamos nem armazenamos dados de cartão: toda a transação acontece dentro da Cakto, que é certificada e usa criptografia de ponta a ponta. Seus dados financeiros nunca passam por este site.'
+    a: 'É. Nós não processamos nem armazenamos dados de cartão: toda a transação acontece dentro da Maisfy, que é certificada e usa criptografia de ponta a ponta. Seus dados financeiros nunca passam por este site.'
   },
   {
     q: 'Qual a diferença entre curso, e-book e guia?',

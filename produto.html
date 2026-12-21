@@ -83,7 +83,7 @@
   <div class="container">
     <div class="footer__bottom" style="border-top:none;padding-top:0">
       <span>© <span id="ano"></span> Compra Que Rende</span>
-      <span>Pagamentos processados por <b class="gold-text">Cakto</b> e <b class="gold-text">Maisfy</b> 🔒</span>
+      <span>Pagamentos processados por <b class="gold-text">Maisfy</b> 🔒</span>
     </div>
     <p class="footer__disclaimer" id="rodapeEndereco"></p>
   </div>
@@ -256,7 +256,7 @@ if (!p){
             <h3>Risco zero para você</h3>
             <p>
               Comprou, acessou e achou que não é para você? Pede o reembolso dentro de 7 dias
-              direto na Cakto e recebe <b>100% do valor de volta</b> — sem precisar justificar
+              direto na Maisfy e recebe <b>100% do valor de volta</b> — sem precisar justificar
               e sem letra miúda.
             </p>
           </div>
@@ -291,7 +291,7 @@ if (!p){
           </ul>
 
           <div class="pdp__secure">
-            🔒 Compra segura processada pela <b>Cakto</b> ou pela <b>Maisfy</b><br>
+            🔒 Compra segura processada pela <b>Maisfy</b><br>
             Pix · Cartão · Boleto
           </div>
         </div>
@@ -308,7 +308,7 @@ if (!p){
     </section>
   </div>`;
 
-  /* ---- Botões de compra → Cakto ---- */
+  /* ---- Botões de compra → Maisfy ---- */
   const comprar = origem => irParaHotmart(p, origem);
   document.getElementById('btnComprar').addEventListener('click', () => comprar('pdp-principal'));
   document.getElementById('ctaHeader').addEventListener('click', e => { e.preventDefault(); comprar('topo'); });
@@ -340,7 +340,7 @@ if (!p){
 
 document.getElementById('rodapeEndereco').innerHTML =
   `${esc(CONTATO.endereco)} — ${esc(CONTATO.cidade)} · CEP ${esc(CONTATO.cep)}. ` +
-  `Produto comercializado e entregue pela plataformas Cakto e Maisfy, responsáveis pelo processamento do ` +
+  `Produto comercializado e entregue pela plataforma Maisfy, responsáveis pelo processamento do ` +
   `pagamento e pela emissão da nota fiscal. Resultados citados são individuais e não constituem ` +
   `garantia de resultado.`;
 
