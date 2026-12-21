@@ -198,16 +198,25 @@ document.getElementById('chipsTipo').innerHTML = TIPOS_LISTA.map(t => `
     ${esc(t.icone)} ${esc(t.nome)}
   </button>`).join('');
 
-/* ---- Render ---- */
-function render(){
+/* ---- Render ----
+   Catálogo grande (afiliados): desenha 24 por vez e o botão
+   "Ver mais" acrescenta o resto, para a página não travar. */
+const POR_PAGINA = 24;
+let mostrando = POR_PAGINA;
+
+function render(manterQtd){
+  if (!manterQtd) mostrando = POR_PAGINA;
   const lista = DB.ordenar(
     DB.filtrar(estado.categoria, estado.termo, estado.tipo),
     estado.ordem
   );
 
   const el = document.getElementById('gridProdutos');
+  const resto = lista.length - mostrando;
   el.innerHTML = lista.length
-    ? lista.map((p, i) => cardProduto(p, i)).join('')
+    ? lista.slice(0, mostrando).map((p, i) => cardProduto(p, i % 6)).join('')
+      + (resto > 0 ? `<div style="grid-column:1/-1;text-align:center;margin-top:1rem">
+          <button class="btn btn--ghost" onclick="verMais()">Ver mais produtos (${resto})</button></div>` : '')
     : `<div class="empty">
          <h3>Nenhum produto encontrado</h3>
          <p>Tente outra palavra, outro tema ou limpe os filtros.</p>
@@ -231,6 +240,8 @@ function render(){
   initReveal();
   initTilt();
 }
+
+window.verMais = function verMais(){ mostrando += POR_PAGINA; render(true); };
 
 /* Exposta no escopo global porque o botão do estado vazio é
    criado por innerHTML e chama pelo onclick. */
