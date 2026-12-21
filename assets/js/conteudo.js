@@ -119,7 +119,7 @@ const SCHEMA = [
     { k:'marquee.ativo', label:'Mostrar a faixa', tipo:'bool', padrao:true },
     { k:'marquee.itens', label:'Itens da faixa', tipo:'lista',
       padrao:['✓ A partir de R$ 12','✓ Acesso vitalício','✓ 7 dias de garantia',
-              '✓ Pagamento seguro Maisfy','✓ Pix, cartão ou boleto','✓ Atendimento por WhatsApp',
+              '✓ Pagamento seguro Maisfy','✓ Pix ou cartão','✓ Atendimento por WhatsApp',
               '✓ Acesse pelo celular','✓ Atualizações grátis'],
       ajuda:'Um por linha. Entre 6 e 10 funciona melhor.' }
   ]
@@ -165,7 +165,7 @@ const SCHEMA = [
       ],
       padrao:[
         { titulo:'Escolha o produto',    texto:'Veja o conteúdo completo, o formato e o que dizem as pessoas antes de decidir. Nada é escondido.' },
-        { titulo:'Compre com segurança', texto:'O pagamento acontece dentro da Maisfy, com Pix, cartão ou boleto. Seus dados nunca passam por aqui.' },
+        { titulo:'Compre com segurança', texto:'O pagamento acontece dentro da Maisfy, com Pix ou cartão. Seus dados nunca passam por aqui.' },
         { titulo:'Receba na hora',       texto:'Compra aprovada, acesso liberado em seguida. No Pix e no cartão costuma levar menos de 5 minutos.' },
         { titulo:'Use e aplique',        texto:'Acesse no celular ou no computador. E com 7 dias para desistir se não for o que esperava.' }
       ]
@@ -240,7 +240,7 @@ const SCHEMA = [
       ],
       padrao:[
         { q:'Como recebo o produto depois de comprar?',
-          a:'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.' },
+          a:'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix.' },
         { q:'Por quanto tempo tenho acesso?',
           a:'O acesso é vitalício. Você compra uma vez e acessa quantas vezes quiser, pelo tempo que quiser, incluindo as atualizações futuras do material sem pagar nada a mais.' },
         { q:'E se eu não gostar? Tem garantia?',
@@ -248,7 +248,7 @@ const SCHEMA = [
         { q:'Por que os preços são tão baixos?',
           a:'Porque é exatamente essa a proposta. Trabalhamos com infoprodutos de baixo custo para que o preço não seja o motivo de alguém deixar de aprender algo útil. Conteúdo prático, direto, sem enrolação e sem custar o valor de uma prestação.' },
         { q:'Quais são as formas de pagamento?',
-          a:'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.' },
+          a:'Cartão de crédito com parcelamento e Pix. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.' },
         { q:'Preciso ter experiência ou conhecimento prévio?',
           a:'Na maior parte dos produtos, não. Cada página informa o nível — quase tudo é feito para iniciante absoluto e começa explicando o básico antes de avançar.' },
         { q:'O pagamento é seguro?',
@@ -319,7 +319,7 @@ const SCHEMA = [
 
     { k:'pd.seguranca',   label:'Aviso de compra segura', tipo:'texto',
       padrao:'🔒 Compra segura processada pela Maisfy' },
-    { k:'pd.formasPgto',  label:'Formas de pagamento', tipo:'texto', padrao:'Pix · Cartão · Boleto' },
+    { k:'pd.formasPgto',  label:'Formas de pagamento', tipo:'texto', padrao:'Pix · Cartão' },
     { k:'pd.relacionados',label:'Título dos relacionados', tipo:'texto', padrao:'Quem viu este também levou' }
   ]
 },

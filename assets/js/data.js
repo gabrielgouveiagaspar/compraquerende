@@ -729,7 +729,7 @@ const DEPOIMENTOS = [
 const FAQS = [
   {
     q: 'Como recebo o produto depois de comprar?',
-    a: 'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix, e em até 2 dias úteis no boleto.'
+    a: 'O pagamento é processado pela Maisfy, plataforma de pagamento de produtos digitais. Assim que a compra é aprovada, a própria Maisfy envia o acesso — em geral em menos de 5 minutos no cartão ou no Pix.'
   },
   {
     q: 'Por quanto tempo tenho acesso?',
@@ -745,7 +745,7 @@ const FAQS = [
   },
   {
     q: 'Quais são as formas de pagamento?',
-    a: 'Cartão de crédito com parcelamento, Pix e boleto bancário. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.'
+    a: 'Cartão de crédito com parcelamento e Pix. Tudo no checkout da Maisfy. Como os valores são baixos, na maioria dos produtos o Pix sai na hora e o acesso é imediato.'
   },
   {
     q: 'Preciso ter experiência ou conhecimento prévio?',
