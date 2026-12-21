@@ -318,7 +318,7 @@ const SCHEMA = [
     { k:'pd.ajudaBotao',  label:'Caixa de dúvida — botão', tipo:'texto', padrao:'💬 Perguntar' },
 
     { k:'pd.seguranca',   label:'Aviso de compra segura', tipo:'texto',
-      padrao:'🔒 Compra segura processada pela Cakto' },
+      padrao:'🔒 Compra segura processada pela Cakto ou Maisfy' },
     { k:'pd.formasPgto',  label:'Formas de pagamento', tipo:'texto', padrao:'Pix · Cartão · Boleto' },
     { k:'pd.relacionados',label:'Título dos relacionados', tipo:'texto', padrao:'Quem viu este também levou' }
   ]
@@ -394,9 +394,9 @@ const SCHEMA = [
     { k:'rod.copyright', label:'Linha de copyright', tipo:'texto',
       padrao:'Compra Que Rende. Todos os direitos reservados.',
       ajuda:'O ano é colocado automaticamente na frente.' },
-    { k:'rod.pagamento', label:'Selo de pagamento', tipo:'texto', padrao:'Pagamentos processados por Cakto 🔒' },
+    { k:'rod.pagamento', label:'Selo de pagamento', tipo:'texto', padrao:'Pagamentos processados por Cakto e Maisfy 🔒' },
     { k:'rod.aviso',     label:'Aviso legal', tipo:'area',
-      padrao:'Este site não é afiliado ao Facebook, Google ou Instagram. Os produtos são comercializados e entregues pela plataforma Cakto, responsável pelo processamento dos pagamentos e pela entrega dos produtos, que são de produtores parceiros. Os resultados citados em depoimentos são individuais e não representam garantia de resultado — dependem do esforço, da dedicação e do contexto de cada pessoa.',
+      padrao:'Este site não é afiliado ao Facebook, Google ou Instagram. Os produtos são comercializados e entregues pela plataformas Cakto e Maisfy, responsáveis pelo processamento dos pagamentos e pela entrega dos produtos, que são de produtores parceiros. Os resultados citados em depoimentos são individuais e não representam garantia de resultado — dependem do esforço, da dedicação e do contexto de cada pessoa.',
       ajuda:'Recomendo fortemente não apagar. É o que protege você de reclamação sobre promessa de resultado.' }
   ]
 },
