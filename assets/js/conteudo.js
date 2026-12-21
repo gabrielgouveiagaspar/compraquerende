@@ -41,7 +41,7 @@ const SCHEMA = [
   campos: [
     { k:'topo.ativo',     label:'Mostrar a faixa do topo', tipo:'bool', padrao:true },
     { k:'topo.texto',     label:'Texto da faixa', tipo:'texto',
-      padrao:'📚 Cursos, e-books e guias a partir de R$ 9,90 — com 7 dias de garantia.',
+      padrao:'📚 Cursos, e-books e guias a partir de R$ 12 — com 7 dias de garantia.',
       onde:'Topo de todas as páginas' },
     { k:'topo.linkTexto', label:'Texto do link da faixa', tipo:'texto', padrao:'Ver produtos' },
     { k:'topo.linkUrl',   label:'Para onde o link vai', tipo:'texto', padrao:'produtos.html' },
@@ -62,7 +62,7 @@ const SCHEMA = [
   id: 'hero', nome: 'Primeira dobra (hero)', icone: '⭐',
   desc: 'A primeira coisa que a pessoa vê. É onde a maioria decide se fica ou sai.',
   campos: [
-    { k:'hero.eyebrow',  label:'Etiqueta pequena acima do título', tipo:'texto', padrao:'A partir de R$ 9,90' },
+    { k:'hero.eyebrow',  label:'Etiqueta pequena acima do título', tipo:'texto', padrao:'A partir de R$ 12' },
     { k:'hero.titulo',   label:'Título — parte fixa', tipo:'texto', padrao:'Conhecimento que cabe no bolso e' },
     { k:'hero.palavras', label:'Título — palavras que se alternam', tipo:'lista',
       padrao:['rende na prática','vira renda extra','muda a rotina','abre caminho'],
@@ -118,7 +118,7 @@ const SCHEMA = [
   campos: [
     { k:'marquee.ativo', label:'Mostrar a faixa', tipo:'bool', padrao:true },
     { k:'marquee.itens', label:'Itens da faixa', tipo:'lista',
-      padrao:['✓ A partir de R$ 9,90','✓ Acesso vitalício','✓ 7 dias de garantia',
+      padrao:['✓ A partir de R$ 12','✓ Acesso vitalício','✓ 7 dias de garantia',
               '✓ Pagamento seguro Maisfy','✓ Pix, cartão ou boleto','✓ Atendimento por WhatsApp',
               '✓ Acesse pelo celular','✓ Atualizações grátis'],
       ajuda:'Um por linha. Entre 6 e 10 funciona melhor.' }
@@ -270,7 +270,7 @@ const SCHEMA = [
     { k:'cta.titulo',    label:'Título (linha 1)', tipo:'texto', padrao:'Custa menos que um lanche.' },
     { k:'cta.titulo2',   label:'Título (linha 2, colorida)', tipo:'texto', padrao:'Pode valer muito mais.' },
     { k:'cta.subtitulo', label:'Texto de apoio', tipo:'area',
-      padrao:'Produtos a partir de R$ 9,90, com 7 dias para testar e pedir o dinheiro de volta se não for para você.' },
+      padrao:'Produtos a partir de R$ 12, com 7 dias para testar e pedir o dinheiro de volta se não for para você.' },
     { k:'cta.botao',     label:'Texto do botão', tipo:'texto', padrao:'Ver todos os produtos' }
   ]
 },
@@ -409,7 +409,7 @@ const SCHEMA = [
   desc: 'O título e a descrição que aparecem no resultado de busca.',
   campos: [
     { k:'seo.titulo',    label:'Título da página inicial', tipo:'texto',
-      padrao:'Compra Que Rende — Cursos e e-books a partir de R$ 9,90',
+      padrao:'Compra Que Rende — Cursos e e-books a partir de R$ 12',
       ajuda:'Até 60 caracteres. Acima disso o Google corta.' },
     { k:'seo.descricao', label:'Descrição da página inicial', tipo:'area',
       padrao:'Infoprodutos de baixo custo: cursos online, e-books e guias sobre renda extra, empreendedorismo, saúde, segurança e educação. Compra segura pela Maisfy, com 7 dias de garantia.',
