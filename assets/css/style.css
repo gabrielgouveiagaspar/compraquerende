@@ -1445,3 +1445,34 @@ tbody tr:hover{ background:rgba(255,255,255,.02); }
 .ou::before, .ou::after{
   content:""; flex:1; height:1px; background:var(--border);
 }
+
+/* ---------- Destaque Telemedicina e Televeterinária ---------- */
+.tele__box{
+  display:flex; flex-direction:column; align-items:center; gap:22px; text-align:center;
+  padding:36px 24px; border-radius:var(--r-lg);
+  background:linear-gradient(160deg, var(--green-soft), var(--surface) 60%);
+  border:1px solid rgba(25,224,92,.35);
+}
+.tele__head h2{ margin:10px 0 6px; }
+.tele__grid{ display:grid; gap:16px; width:100%; max-width:720px; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); }
+.tele__card{
+  display:flex; flex-direction:column; align-items:center; gap:6px; padding:22px 18px;
+  background:var(--bg-2); border:1px solid var(--border); border-radius:var(--r-lg);
+  transition:transform .2s ease, border-color .2s ease;
+}
+.tele__card:hover, .tele__card:focus-visible{ transform:translateY(-3px); border-color:var(--green); }
+.tele__ico{ font-size:40px; line-height:1; }
+.tele__card strong{ font-size:1.2rem; }
+.tele__preco{ margin-top:4px; font-weight:800; color:var(--green); font-size:1.15rem; }
+.tele__preco small{ font-weight:500; color:var(--muted, #9aa); font-size:.8rem; }
+
+/* ---------- Empresa parceira ---------- */
+.parceira__box{
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:14px 22px;
+  padding:22px 24px; border:1px solid var(--border); border-radius:var(--r-lg); background:var(--surface);
+  text-align:center;
+}
+.parceira__rotulo{ font-size:.75rem; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--green); }
+.parceira__box img{ height:32px; width:auto; mix-blend-mode:screen; }
+.parceira__box > span:last-child{ flex:1 1 260px; max-width:460px; }
+.parceira__box:hover b, .parceira__box:focus-visible b{ text-decoration:underline; }
