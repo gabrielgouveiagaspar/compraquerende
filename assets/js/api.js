@@ -30,6 +30,9 @@ const LIMITE_MS = 8000;
    adianta. Meio minuto ainda cobre a visita que clica por várias
    páginas seguidas, que é o caso que o cache existe para atender. */
 const CACHE_SEGUNDOS = 30;
+/* Troque a versão quando publicar mudanças no catálogo para invalidar
+   o snapshot de sessionStorage criado por versões anteriores do site. */
+const CACHE_VERSAO = 2;
 
 let sessao = null;      /* quem está logado, depois de usuarioAtual() */
 let respondeu = false;  /* o servidor já deu sinal de vida nesta visita? */
@@ -49,6 +52,7 @@ async function pedir(caminho, opcoes = {}){
   try {
     const r = await fetch(BASE + caminho, {
       credentials: 'same-origin',
+      cache: 'no-store',
       signal: freio.signal,
       headers: opcoes.corpo ? { 'Content-Type': 'application/json' } : undefined,
       method: opcoes.metodo || 'GET',
@@ -82,7 +86,7 @@ async function pedir(caminho, opcoes = {}){
    Cache
    --------------------------------------------------------- */
 export const Cache = {
-  KEY: 'cqr_cache',
+  KEY: `cqr_cache_v${CACHE_VERSAO}`,
 
   /* O cache é por aba (sessionStorage), mas quem edita usa duas: o
      painel numa, o site na outra. Limpar só a do painel deixava a
