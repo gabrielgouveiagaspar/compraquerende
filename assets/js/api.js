@@ -32,7 +32,7 @@ const LIMITE_MS = 8000;
 const CACHE_SEGUNDOS = 30;
 /* Troque a versão quando publicar mudanças no catálogo para invalidar
    o snapshot de sessionStorage criado por versões anteriores do site. */
-const CACHE_VERSAO = 2;
+const CACHE_VERSAO = 3;
 
 let sessao = null;      /* quem está logado, depois de usuarioAtual() */
 let respondeu = false;  /* o servidor já deu sinal de vida nesta visita? */

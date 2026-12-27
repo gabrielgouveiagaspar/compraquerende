@@ -535,7 +535,7 @@ function linkHotmart(produto, origem){
 function irParaHotmart(produto, origem){
   const url = linkHotmart(produto, origem);
   if (url === '#' || url.includes('SEU-CODIGO-AQUI')){
-    toast('Link da Maisfy ainda não configurado para este produto.');
+    toast('As vendas deste produto abrem em breve.');
     return;
   }
   /* Se instalar Pixel do Meta ou Google Ads, dispare o evento aqui:
