@@ -1491,7 +1491,7 @@ tbody tr:hover{ background:rgba(255,255,255,.02); }
 
 /* ---------- Campanha solidária ---------- */
 .campanha{ padding-top:28px; padding-bottom:12px; }
-.campanha__box{ display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center; padding:24px;
+.campanha__box{ display:grid; grid-template-columns:minmax(0,380px) 1fr; gap:32px; align-items:center; padding:24px;
   background:var(--surface); border:2px solid var(--gold); border-radius:var(--r-lg); }
 .campanha__capa img{ display:block; width:100%; height:auto; border-radius:16px; }
 .campanha__txt h2{ margin:12px 0 10px; }
