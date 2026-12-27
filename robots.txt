@@ -13,8 +13,9 @@ Disallow: /admin.html
 Disallow: /login
 Disallow: /login.html
 
-# A API devolve JSON, nao pagina. Nada a indexar, e visita de robo
-# so gasta o servidor.
+# Dados publicos necessarios para exibir o catalogo.
 Disallow: /api/
+Allow: /api/produtos.json
+Allow: /api/conteudo.json
 
 Sitemap: https://compraquerende.com.br/sitemap.xml
