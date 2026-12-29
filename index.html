@@ -508,12 +508,10 @@ document.getElementById('ano').textContent = new Date().getFullYear();
 document.getElementById('gridCategorias').innerHTML = DB.categorias
   .filter(c => c.id !== 'todos')
   .map((c, i) => {
-    const qtd = DB.listar().filter(p => p.categoria === c.id).length;
     return `
       <a class="cat-card spotlight reveal" data-delay="${i * 60}" href="produtos.html?cat=${encodeURIComponent(c.id)}">
         <span class="cat-card__ico">${esc(c.icone)}</span>
         <span class="cat-card__nome">${esc(c.nome)}</span>
-        <span class="cat-card__qtd">${qtd} ${qtd === 1 ? 'produto' : 'produtos'}</span>
       </a>`;
   }).join('');
 
