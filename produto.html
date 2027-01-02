@@ -251,6 +251,7 @@ if (!p){
             </div>`).join('')}
         </div>`}
 
+        ${(p.conclusao || []).map(t => `<p class="pdp__lead">${esc(t)}</p>`).join('')}
         ${!(p.paraQuem || []).length ? '' : `
         <h2 class="reveal" style="margin-top:56px">Para quem é</h2>
         <ul class="checklist">
